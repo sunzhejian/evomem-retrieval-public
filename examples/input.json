@@ -1,0 +1,15 @@
+{
+  "records": [
+    {
+      "id": "m1",
+      "text": "水位 监测",
+      "source": "synthetic"
+    },
+    {
+      "id": "m2",
+      "text": "流量 采样",
+      "source": "synthetic"
+    }
+  ],
+  "query": "水位"
+}
